@@ -1,0 +1,11 @@
+{
+    "python.languageServer": "Pylance",
+    "python.analysis.typeCheckingMode": "basic", 
+    "python.analysis.packageIndexDepths": [
+        { "name": "sklearn", "depth": 5 },
+        { "name": "torch", "depth": 5 },
+        { "name": "tensorflow", "depth": 5 },
+        { "name": "pandas", "depth": 3 }
+    ],
+    "python.analysis.diagnosticMode": "workspace"
+}
